@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =========================================================
+       SEO / VISTA PREVIA EN REDES (cambia los textos si quieres)
+       ========================================================= -->
+  <title>Lumaray | Detalles que iluminan tu esencia</title>
+  <meta name="description" content="Lumaray: ropa, tecnología, juguetes, belleza y detalles especiales. Pide fácil por WhatsApp.">
+  <meta name="keywords" content="Lumaray, tienda en línea, ropa, tecnología, juguetes, regalos, belleza">
+  <meta name="theme-color" content="#3a1a5c">
+  <link rel="canonical" href="https://lumarayoficial.com/">
+
+  <!-- Open Graph (Facebook, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lumaray | Detalles que iluminan tu esencia">
+  <meta property="og:description" content="Ropa, tecnología, juguetes y detalles especiales. Pide por WhatsApp.">
+  <meta property="og:url" content="https://lumarayoficial.com/">
+  <meta property="og:image" content="https://lumarayoficial.com/img/portada.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Search Console: pega aquí tu código de verificación (opcional) -->
+  <meta name="google-site-verification" content="">
+
+  <!-- Datos del negocio y ubicación para Google (CAMBIA los valores) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Lumaray",
+    "url": "https://lumarayoficial.com/",
+    "image": "https://lumarayoficial.com/img/portada.jpg",
+    "telephone": "+52 000 000 0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Tu calle y número",
+      "addressLocality": "Tu ciudad",
+      "addressRegion": "Tu estado",
+      "postalCode": "00000",
+      "addressCountry": "MX"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 0.0, "longitude": 0.0 },
+    "sameAs": []
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --plum-900:#22103a; --plum-800:#2f1650; --plum-700:#3a1a5c; --plum-600:#5b2d8a;
+      --purple:#7b4fa8; --purple-light:#b48ae0; --lav:#efe3fb;
+      --pink:#e85c9a; --pink-soft:#f7b6d2; --blush:#fde3ee;
+      --gold:#e8b85c; --white:#ffffff; --ink:#2a1640; --muted:#6f5a82;
+      --radius:18px; --shadow:0 10px 30px rgba(58,26,92,.12); --shadow-hover:0 18px 40px rgba(58,26,92,.22);
+      --wa:#25D366;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+    .container{width:min(1200px,92%);margin-inline:auto}
+    .serif{font-family:'Playfair Display',Georgia,serif}
+
+    /* ---------- Header ---------- */
+    .header{position:sticky;top:0;z-index:50;background:rgba(34,16,58,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .header .container{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .logo{display:flex;flex-direction:column;line-height:1;color:#fff}
+    .logo b{font-family:'Playfair Display',serif;font-weight:500;letter-spacing:.32em;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+    .logo small{font-size:.58rem;letter-spacing:.3em;color:var(--pink-soft);margin-top:6px;text-transform:uppercase}
+    .nav{display:flex;align-items:center;gap:28px;color:#e9dcf7;font-size:.95rem}
+    .nav a:hover{color:#fff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:500;transition:transform .2s,box-shadow .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+    .btn-pink{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;box-shadow:0 10px 25px rgba(232,92,154,.4)}
+    .btn-ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+    .btn-ghost:hover{background:rgba(255,255,255,.1)}
+    .icon{width:18px;height:18px;display:inline-block;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;flex-shrink:0}
+    .i-wa{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/whatsapp.svg)}
+    .i-instagram{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/instagram.svg)}
+    .i-facebook{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/facebook.svg)}
+    .i-tiktok{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/tiktok.svg)}
+    .i-youtube{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/youtube.svg)}
+    .i-pinterest{--i:url(https://cdn.jsdelivr.net/npm/simple-icons@11/icons/pinterest.svg)}
+
+    /* ---------- Hero (fondo oscuro con aurora en movimiento) ---------- */
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at top left,var(--plum-600),var(--plum-800) 55%,var(--plum-900));color:#fff;padding:clamp(60px,10vw,120px) 0 clamp(90px,12vw,150px)}
+    .aurora{position:absolute;inset:0;pointer-events:none}
+    .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:float 14s ease-in-out infinite}
+    .b1{width:45vw;height:45vw;max-width:520px;max-height:520px;background:#e85c9a;top:-15%;right:-10%}
+    .b2{width:40vw;height:40vw;max-width:460px;max-height:460px;background:#8f5bd6;bottom:-25%;left:-10%;animation-delay:-5s}
+    .b3{width:25vw;height:25vw;max-width:300px;max-height:300px;background:#f7b6d2;top:30%;left:45%;opacity:.35;animation-delay:-9s}
+    @keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(6%,8%) scale(1.08)}66%{transform:translate(-5%,4%) scale(.95)}}
+    .spark{position:absolute;color:#fff;opacity:0;animation:twinkle 4s ease-in-out infinite}
+    @keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.9;transform:scale(1)}}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:.78rem;color:var(--pink-soft)}
+    .hero h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(2.6rem,6.5vw,5rem);line-height:1.05;margin:14px 0 20px}
+    .hero h1 .heart{display:inline-block;font-family:'DM Sans',system-ui,sans-serif;font-size:.75em;line-height:1;color:var(--pink-soft);vertical-align:.05em;animation:beat 2.4s ease-in-out infinite}
+    @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(1)}}
+    .hero h1 em{display:inline-block;padding:0 .12em .12em 0;font-style:italic;background:linear-gradient(90deg,var(--pink-soft),#fff,var(--purple-light));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 6s linear infinite}
+    @keyframes shine{to{background-position:200% center}}
+    .hero p{color:#e3d4f2;font-size:clamp(1rem,1.6vw,1.15rem);max-width:520px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+    .hero-card{position:relative;border-radius:28px;padding:28px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .hero-card img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;background:linear-gradient(135deg,var(--pink-soft),var(--purple-light))}
+    .hero-ph{display:none;place-items:center;aspect-ratio:4/5;border-radius:20px;font-size:5rem;background:linear-gradient(135deg,var(--pink-soft),var(--purple-light))}
+    .nav a,.logo small{white-space:nowrap}
+    .hero-tag{position:absolute;bottom:-18px;left:-18px;background:#fff;color:var(--plum-700);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem}
+    .wave{position:absolute;bottom:-1px;left:0;width:200%;height:90px;animation:wave 18s linear infinite}
+    @keyframes wave{to{transform:translateX(-50%)}}
+
+    /* ---------- Confianza ---------- */
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-50px;position:relative;z-index:3}
+    .trust div{background:#fff;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center}
+    .trust span{font-size:1.6rem;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--blush);flex-shrink:0}
+    .trust b{display:block;font-size:.95rem}
+    .trust small{color:var(--muted);font-size:.82rem}
+
+    /* ---------- Catálogo (fondo claro en movimiento) ---------- */
+    .catalog{position:relative;padding:90px 0 100px;background:linear-gradient(120deg,#fff 0%,#fdeef5 30%,#f1e6fc 60%,#fff 100%);background-size:300% 300%;animation:bgmove 18s ease infinite}
+    @keyframes bgmove{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    .section-title{text-align:center;margin-bottom:36px}
+    .section-title .eyebrow{color:var(--pink)}
+    .section-title h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(2rem,4.5vw,3rem);color:var(--plum-700);margin-top:8px}
+    .tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:38px}
+    .tab{padding:10px 20px;border-radius:999px;background:#fff;color:var(--plum-700);border:1.5px solid #ead9f7;font-weight:500;transition:all .25s;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}
+    .tab:hover{border-color:var(--purple-light);transform:translateY(-2px)}
+    .tab.active{background:var(--plum-700);color:#fff;border-color:var(--plum-700);box-shadow:0 8px 20px rgba(58,26,92,.3)}
+    .tab .count{font-size:.75rem;background:var(--blush);color:var(--pink);border-radius:999px;padding:1px 8px}
+    .tab.active .count{background:rgba(255,255,255,.18);color:#fff}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
+    .card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s;opacity:0;transform:translateY(24px)}
+    .card.visible{opacity:1;transform:none}
+    .card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
+    .card-img{position:relative;aspect-ratio:1/1;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,var(--blush),var(--lav))}
+    .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .card:hover .card-img img{transform:scale(1.07)}
+    .placeholder{width:100%;height:100%;display:grid;place-items:center;font-size:4rem}
+    .badge{position:absolute;top:14px;left:14px;background:var(--pink);color:#fff;font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.03em}
+    .badge.out{background:#6b6275}
+    .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+    .card-cat{font-size:.72rem;text-transform:uppercase;letter-spacing:.15em;color:var(--purple)}
+    .card h3{font-family:'Playfair Display',serif;font-weight:500;font-size:1.2rem;margin:4px 0 6px;color:var(--plum-800)}
+    .card p{color:var(--muted);font-size:.9rem;flex:1}
+    .price{display:flex;align-items:baseline;gap:10px;margin:14px 0}
+    .price b{font-size:1.35rem;color:var(--plum-700)}
+    .price s{color:#a596b3;font-size:.9rem}
+    .card-actions{display:flex;gap:8px}
+    .card-actions .btn{padding:10px 14px;font-size:.88rem;flex:1}
+    .btn-light{background:var(--lav);color:var(--plum-700)}
+    .btn-light:hover{background:#e4d2f8}
+    .empty{text-align:center;color:var(--muted);padding:40px;grid-column:1/-1}
+
+    /* ---------- Por qué Lumaray ---------- */
+    .why{background:var(--plum-800);color:#fff;padding:90px 0;position:relative;overflow:hidden}
+    .why .section-title h2{color:#fff}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+    .why-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:30px;transition:background .3s}
+    .why-item:hover{background:rgba(255,255,255,.1)}
+    .why-item span{font-size:2rem}
+    .why-item h3{font-family:'Playfair Display',serif;font-weight:500;margin:12px 0 8px;font-size:1.3rem}
+    .why-item p{color:#d9c8ec;font-size:.95rem}
+
+    /* ---------- Footer ---------- */
+    footer{background:var(--plum-900);color:#cdb9e3;padding:60px 0 30px}
+    .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+    footer h4{color:#fff;margin-bottom:14px;font-weight:500}
+    footer li{list-style:none;margin:6px 0}
+    footer a:hover{color:#fff}
+    .socials{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+    .socials a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:background .25s,transform .25s}
+    .socials a:hover{background:var(--pink);transform:translateY(-3px)}
+    .copy{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding-top:22px;text-align:center;font-size:.85rem}
+
+    /* ---------- WhatsApp flotante ---------- */
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 25px rgba(37,211,102,.45);animation:pulse 2.5s infinite}
+    .wa-float .icon{width:30px;height:30px}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+    /* ---------- Modal de detalles ---------- */
+    dialog{border:none;border-radius:26px;padding:0;width:min(860px,94vw);max-height:92vh;margin:auto;box-shadow:0 30px 80px rgba(34,16,58,.4)}
+    dialog::backdrop{background:rgba(34,16,58,.6);backdrop-filter:blur(4px)}
+    .modal{display:grid;grid-template-columns:1fr 1fr}
+    .modal-img{background:linear-gradient(135deg,var(--blush),var(--lav));min-height:320px}
+    .modal-img img{width:100%;height:100%;object-fit:cover}
+    .modal-body{padding:34px;position:relative}
+    .modal-body h3{font-family:'Playfair Display',serif;font-weight:500;font-size:1.8rem;color:var(--plum-800);margin:6px 0 10px;padding-right:30px}
+    .modal-body p{color:var(--muted)}
+    .modal-body ul{margin:16px 0;padding-left:0}
+    .modal-body li{list-style:none;padding:6px 0;border-bottom:1px dashed #eadff3;font-size:.92rem}
+    .modal-body li::before{content:"✦ ";color:var(--pink)}
+    .close{position:absolute;top:16px;right:18px;font-size:1.6rem;color:var(--muted);line-height:1}
+
+    /* ---------- Responsive: tablet ---------- */
+    @media (max-width:960px){
+      .hero-grid{grid-template-columns:1fr;text-align:center}
+      .hero p{margin-inline:auto}
+      .hero-cta{justify-content:center}
+      .hero-card{max-width:380px;margin:20px auto 0}
+      .trust{grid-template-columns:repeat(2,1fr)}
+      .why-grid{grid-template-columns:1fr 1fr}
+      .foot-grid{grid-template-columns:1fr 1fr}
+    }
+    /* ---------- Responsive: móvil ---------- */
+    @media (max-width:860px){ .nav .link{display:none} }
+    @media (max-width:700px){
+      .nav{gap:10px}
+      .header .btn-wa{padding:10px 14px}
+      .header .btn-wa .txt{display:none}
+      .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:4px 4% 10px;margin-inline:-4%;scrollbar-width:none}
+      .tabs::-webkit-scrollbar{display:none}
+      .trust{grid-template-columns:1fr 1fr;gap:12px}
+      .trust div{flex-direction:column;text-align:center;padding:16px 10px}
+      .why-grid,.foot-grid{grid-template-columns:1fr}
+      .modal{grid-template-columns:1fr}
+      .modal-img{min-height:240px;max-height:320px}
+      .modal-body{padding:24px}
+      .hero-tag{left:50%;transform:translateX(-50%);white-space:nowrap}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr 1fr;gap:14px}
+      .card-body{padding:12px 12px 14px}
+      .card h3{font-size:1rem}
+      .card p{font-size:.8rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+      .price b{font-size:1.1rem}
+      .card-actions{flex-direction:column}
+      .card-actions .btn{padding:9px 10px;font-size:.82rem}
+      .badge{top:8px;left:8px;font-size:.68rem;padding:3px 9px}
+      .wa-float{width:54px;height:54px;right:16px;bottom:16px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .card{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+
+<!-- =====================================================================
+     ⚙️  CONFIGURACIÓN — CAMBIA AQUÍ TUS DATOS
+     =====================================================================
+     • whatsapp: número con código de país, SIN "+", espacios ni guiones.
+                 Ejemplo México: "5215512345678"
+     • Redes: pega el link completo. Si dejas "" el ícono no aparece.
+     • googleAnalyticsId: tu ID de Google Analytics 4, ejemplo "G-ABC123XYZ"
+     • metaPixelId: tu ID de Meta (Facebook) Pixel, ejemplo "123456789012345"
+     ===================================================================== -->
+<script>
+const CONFIG = {
+  whatsapp: "7298098387",
+  mensajeGeneral: "¡Hola Lumaray! 💜 Me gustaría información sobre sus productos.",
+  moneda: "MXN",
+  idioma: "es-MX",
+
+  redes: {
+    instagram: "https://instagram.com/",
+    facebook:  "https://facebook.com/",
+    tiktok:    "https://tiktok.com/",
+    youtube:   "",
+    pinterest: ""
+  },
+
+  googleAnalyticsId: "",   // ej. "G-ABC123XYZ"
+  metaPixelId: "",         // ej. "123456789012345"
+
+  correo: "lumaray.oficial@gmail.com",   // ⚠️ cambia por un correo que ya funcione (ej. tu Gmail de Lumaray)
+  ubicacion: "Tu ciudad, México",
+  horario: "Lun a Sáb · 10:00 a 19:00"
+};
+
+/* =====================================================================
+   🗂️  CATEGORÍAS (pestañas)
+   Para AGREGAR una: copia una línea { ... }, pégala y cambia los datos.
+   Para BORRAR una: elimina su línea.
+   "id" va en minúsculas y sin espacios; los productos lo usan en "categoria".
+   ===================================================================== */
+const CATEGORIAS = [
+  { id: "ropa",        nombre: "Ropa",        icono: "👗" },
+  { id: "tecnologia",  nombre: "Tecnología",  icono: "🎧" },
+  { id: "juguetes",    nombre: "Juguetes",    icono: "🧸" },
+  { id: "belleza",     nombre: "Belleza",     icono: "💄" },
+  { id: "accesorios",  nombre: "Accesorios",  icono: "💍" },
+  { id: "moda",  nombre: "Moda",  icono: "😎" },
+];
+
+/* =====================================================================
+   🛍️  PRODUCTOS (tarjetas)
+   Para AGREGAR uno: copia un bloque completo desde { hasta }, pégalo y cambia los datos.
+   Para BORRAR uno: elimina su bloque completo.
+   • imagen: ruta de tu foto, ej. "img/bata-gatita.jpg" (sube la foto a la carpeta img).
+             Si la dejas "" se muestra un fondo con el ícono de la categoría.
+   • precioAnterior: pon un número para mostrar el precio tachado, o null.
+   • etiqueta: "Nuevo", "Oferta", "Más vendido"... o "" para ninguna.
+   • disponible: true = hay stock · false = muestra "Agotado".
+   • detalles: lista de características que se ven al abrir el producto.
+   ===================================================================== */
+const PRODUCTOS = [
+  {
+    nombre: "Bata Gatita",
+    categoria: "ropa",
+    descripcion: "Suave, calientita y perfecta para tus momentos de descanso.",
+    precio: 450,
+    precioAnterior: 550,
+    imagen: "",
+    etiqueta: "Más vendido",
+    disponible: true,
+    detalles: ["Tela extrasuave", "Con capucha y pompones", "Talla unitalla", "Ideal para regalar"]
+  },
+  {
+    nombre: "Pantuflas Nube",
+    categoria: "ropa",
+    descripcion: "Pantuflas acolchadas con suela antiderrapante.",
+    precio: 250,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "Nuevo",
+    disponible: true,
+    detalles: ["Tallas 23 a 26", "Colores: rosa y lila", "Suela antiderrapante"]
+  },
+  {
+    nombre: "Audífonos Bluetooth",
+    categoria: "tecnologia",
+    descripcion: "Sonido claro, batería de larga duración y diseño en rosa pastel.",
+    precio: 320,
+    precioAnterior: 399,
+    imagen: "",
+    etiqueta: "Oferta",
+    disponible: true,
+    detalles: ["Bluetooth 5.3", "Hasta 20 horas de batería", "Estuche de carga USB-C"]
+  },
+  {
+    nombre: "Lámpara LED de Luna",
+    categoria: "tecnologia",
+    descripcion: "Luz cálida con 16 colores y control remoto.",
+    precio: 280,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "",
+    disponible: true,
+    detalles: ["16 colores", "Recargable", "Control remoto incluido"]
+  },
+  {
+    nombre: "Peluche Gatita",
+    categoria: "juguetes",
+    descripcion: "Peluche suave y abrazable, el regalo perfecto.",
+    precio: 199,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "",
+    disponible: false,
+    detalles: ["30 cm de alto", "Material hipoalergénico"]
+  },
+  {
+    nombre: "Kit de Skincare",
+    categoria: "belleza",
+    descripcion: "Rutina básica para una piel fresca e hidratada.",
+    precio: 390,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "Nuevo",
+    disponible: true,
+    detalles: ["Limpiador, tónico y crema", "Para todo tipo de piel"]
+  },
+  {
+    nombre: "Collar Corazón",
+    categoria: "accesorios",
+    descripcion: "Collar delicado con dije de corazón y baño de oro.",
+    precio: 180,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "",
+    disponible: true,
+    detalles: ["Baño de oro de 18k", "Cadena ajustable", "Incluye caja de regalo"]
+  },
+  {
+    nombre: "Gagas",
+    categoria: "moda",
+    descripcion: "Gafas nice.",
+    precio: 300,
+    precioAnterior: null,
+    imagen: "",
+    etiqueta: "",
+    disponible: true,
+    detalles: ["Gafas para sol", "Oferta", "Un regalo perfecto"]
+  },
+];
+</script>
+<!-- ===================== FIN DE LA CONFIGURACIÓN ===================== -->
+
+
+<header class="header">
+  <div class="container">
+    <a href="#" class="logo" aria-label="Lumaray inicio"><b>LUMARAY</b><small>Detalles que iluminan tu esencia</small></a>
+    <nav class="nav">
+      <a class="link" href="#catalogo">Catálogo</a>
+      <a class="link" href="#por-que">¿Por qué Lumaray?</a>
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><i class="icon i-wa"></i><span class="txt">WhatsApp</span></a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="aurora" aria-hidden="true">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div id="sparks"></div>
+  </div>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Detalles que</span>
+      <h1>Hacen brillar<br><em>tu día</em> <span class="heart">♡</span></h1>
+      <p>Ropa, tecnología, juguetes y detalles elegidos con cariño para hacer especial cualquier ocasión.</p>
+      <div class="hero-cta">
+        <a href="#catalogo" class="btn btn-pink">Descubre la colección →</a>
+        <a href="#" class="btn btn-ghost js-wa" target="_blank" rel="noopener"><i class="icon i-wa"></i> Escríbenos</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <!-- Cambia esta imagen por tu foto principal: img/portada.jpg -->
+      <img src="img/portada.jpg" alt="Productos Lumaray" onerror="this.nextElementSibling.style.display='grid';this.remove()">
+      <div class="hero-ph">💜</div>
+      <div class="hero-tag">Bonita por dentro y por fuera ♡</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 45 C120 10 240 10 360 45 S600 80 720 45 S960 10 1080 45 S1320 80 1440 45 V90 H0Z" fill="#fdeef5" opacity=".5"/>
+    <path d="M0 60 C120 30 240 30 360 60 S600 90 720 60 S960 30 1080 60 S1320 90 1440 60 V90 H0Z" fill="#ffffff"/>
+  </svg>
+</section>
+
+<div class="container trust">
+  <div><span>✨</span><p><b>Calidad seleccionada</b><small>Revisamos cada producto</small></p></div>
+  <div><span>🤝</span><p><b>Trato honesto</b><small>Precios claros, sin sorpresas</small></p></div>
+  <div><span>💬</span><p><b>Atención personal</b><small>Por WhatsApp</small></p></div>
+  <div><span>🎁</span><p><b>Listo para regalo</b><small>Empaque especial</small></p></div>
+</div>
+
+<section class="catalog" id="catalogo">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Descubre algo para ti</span>
+      <h2>Nuestro catálogo</h2>
+    </div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="why" id="por-que">
+  <div class="aurora" aria-hidden="true"><div class="blob b1" style="opacity:.25"></div></div>
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Nuestra promesa</span>
+      <h2>¿Por qué Lumaray?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><span>✨</span><h3>Calidad elegida</h3><p>Revisamos cada producto con cuidado para que sea perfecto para ti.</p></div>
+      <div class="why-item"><span>💜</span><h3>Trato cercano</h3><p>Te atendemos personalmente y resolvemos tus dudas antes y después de tu compra.</p></div>
+      <div class="why-item"><span>🎀</span><h3>Detalles con amor</h3><p>Empaques bonitos, listos para regalar o para consentirte.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><b>LUMARAY</b><small>Detalles que iluminan tu esencia</small></div>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#" class="js-wa" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a id="mail" href="#"></a></li>
+          <li id="ubicacion"></li>
+          <li id="horario"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categorías</h4>
+        <ul id="foot-cats"></ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Lumaray · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<a href="#" class="wa-float js-wa" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><i class="icon i-wa"></i></a>
+
+<dialog id="modal">
+  <div class="modal">
+    <div class="modal-img" id="m-img"></div>
+    <div class="modal-body">
+      <button class="close" onclick="modal.close()" aria-label="Cerrar">×</button>
+      <span class="card-cat" id="m-cat"></span>
+      <h3 id="m-name"></h3>
+      <div class="price" id="m-price"></div>
+      <p id="m-desc"></p>
+      <ul id="m-det"></ul>
+      <a id="m-wa" class="btn btn-wa" target="_blank" rel="noopener" style="width:100%"><i class="icon i-wa"></i> Pedir por WhatsApp</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+/* ============ Lógica de la página (no necesitas cambiar nada aquí) ============ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => new Intl.NumberFormat(CONFIG.idioma, { style: "currency", currency: CONFIG.moneda, maximumFractionDigits: 2 }).format(n);
+const waLink = txt => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+const catDe = id => CATEGORIAS.find(c => c.id === id) || { nombre: id, icono: "✨" };
+const track = (evento, datos) => {
+  if (window.gtag) gtag("event", evento, datos);
+  if (window.fbq) fbq("track", "Contact", datos);
+};
+let catActual = "todos";
+
+/* Analítica: solo se carga si pusiste los IDs */
+if (CONFIG.googleAnalyticsId) {
+  const s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + CONFIG.googleAnalyticsId;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", CONFIG.googleAnalyticsId);
+}
+if (CONFIG.metaPixelId) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init", CONFIG.metaPixelId); fbq("track", "PageView");
+}
+
+/* Datos generales */
+document.querySelectorAll(".js-wa").forEach(a => {
+  a.href = waLink(CONFIG.mensajeGeneral);
+  a.addEventListener("click", () => track("whatsapp_general", {}));
+});
+$("#socials").innerHTML = Object.entries(CONFIG.redes).filter(([, url]) => url)
+  .map(([red, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="${red}"><i class="icon i-${red}"></i></a>`).join("");
+$("#mail").href = "mailto:" + CONFIG.correo; $("#mail").textContent = CONFIG.correo;
+$("#ubicacion").textContent = "📍 " + CONFIG.ubicacion;
+$("#horario").textContent = "🕒 " + CONFIG.horario;
+$("#year").textContent = new Date().getFullYear();
+$("#foot-cats").innerHTML = CATEGORIAS.map(c => `<li><a href="#catalogo" data-cat="${esc(c.id)}">${c.icono} ${esc(c.nombre)}</a></li>`).join("");
+$("#foot-cats").addEventListener("click", e => { const a = e.target.closest("a"); if (a) setCat(a.dataset.cat); });
+
+/* Destellos del hero */
+const sparks = $("#sparks");
+for (let i = 0; i < 18; i++) {
+  const s = document.createElement("span");
+  s.className = "spark"; s.textContent = i % 3 ? "✦" : "♡";
+  s.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;font-size:${8+Math.random()*14}px;animation-delay:${-Math.random()*4}s;animation-duration:${3+Math.random()*4}s`;
+  sparks.appendChild(s);
+}
+
+/* Pestañas */
+function renderTabs() {
+  const todas = [{ id: "todos", nombre: "Todos", icono: "♡" }, ...CATEGORIAS];
+  $("#tabs").innerHTML = todas.map(c => {
+    const n = c.id === "todos" ? PRODUCTOS.length : PRODUCTOS.filter(p => p.categoria === c.id).length;
+    return `<button class="tab ${c.id === catActual ? "active" : ""}" role="tab" data-cat="${esc(c.id)}">${c.icono} ${esc(c.nombre)} <span class="count">${n}</span></button>`;
+  }).join("");
+}
+function setCat(id) { catActual = id; renderTabs(); renderProductos(); }
+$("#tabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) setCat(b.dataset.cat); });
+
+/* Tarjetas */
+const imgHTML = p => p.imagen
+  ? `<img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>${catDe(p.categoria).icono}</div>'">`
+  : `<div class="placeholder">${catDe(p.categoria).icono}</div>`;
+const precioHTML = p => `<b>${fmt(p.precio)}</b>${p.precioAnterior ? `<s>${fmt(p.precioAnterior)}</s>` : ""}`;
+const msgProducto = p => `¡Hola Lumaray! 💜 Me interesa: ${p.nombre} (${fmt(p.precio)}). ¿Está disponible?`;
+
+function renderProductos() {
+  const lista = PRODUCTOS.map((p, i) => ({ ...p, i })).filter(p => catActual === "todos" || p.categoria === catActual);
+  $("#grid").innerHTML = lista.length ? lista.map(p => `
+    <article class="card">
+      <div class="card-img" data-open="${p.i}">
+        ${imgHTML(p)}
+        ${!p.disponible ? `<span class="badge out">Agotado</span>` : p.etiqueta ? `<span class="badge">${esc(p.etiqueta)}</span>` : ""}
+      </div>
+      <div class="card-body">
+        <span class="card-cat">${esc(catDe(p.categoria).nombre)}</span>
+        <h3>${esc(p.nombre)}</h3>
+        <p>${esc(p.descripcion)}</p>
+        <div class="price">${precioHTML(p)}</div>
+        <div class="card-actions">
+          <button class="btn btn-light" data-open="${p.i}">Ver detalles</button>
+          ${p.disponible
+            ? `<a class="btn btn-wa" href="${waLink(msgProducto(p))}" target="_blank" rel="noopener" data-track="${p.i}"><i class="icon i-wa"></i> Pedir</a>`
+            : `<a class="btn btn-light" href="${waLink("¡Hola! ¿Cuándo vuelve a estar disponible " + p.nombre + "?")}" target="_blank" rel="noopener">Avísame</a>`}
+        </div>
+      </div>
+    </article>`).join("")
+    : `<p class="empty">Muy pronto tendremos productos aquí 💜</p>`;
+  observeCards();
+}
+$("#grid").addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o) openModal(+o.dataset.open);
+  const t = e.target.closest("[data-track]"); if (t) track("pedir_whatsapp", { producto: PRODUCTOS[+t.dataset.track].nombre });
+});
+
+/* Animación al aparecer */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
+}), { threshold: .12 }) : null;
+function observeCards() {
+  document.querySelectorAll(".card").forEach((c, i) => {
+    c.style.transitionDelay = (i % 4) * 70 + "ms";
+    io ? io.observe(c) : c.classList.add("visible");
+  });
+}
+
+/* Modal de detalles */
+const modal = $("#modal");
+function openModal(i) {
+  const p = PRODUCTOS[i];
+  $("#m-img").innerHTML = imgHTML(p);
+  $("#m-cat").textContent = catDe(p.categoria).nombre;
+  $("#m-name").textContent = p.nombre;
+  $("#m-price").innerHTML = precioHTML(p);
+  $("#m-desc").textContent = p.descripcion;
+  $("#m-det").innerHTML = (p.detalles || []).map(d => `<li>${esc(d)}</li>`).join("") + (!p.disponible ? `<li>Agotado por el momento</li>` : "");
+  $("#m-wa").href = waLink(p.disponible ? msgProducto(p) : "¡Hola! ¿Cuándo vuelve a estar disponible " + p.nombre + "?");
+  $("#m-wa").onclick = () => track("pedir_whatsapp", { producto: p.nombre });
+  modal.showModal();
+  track("ver_producto", { producto: p.nombre });
+}
+modal.addEventListener("click", e => { if (e.target === modal) modal.close(); });
+
+renderTabs();
+renderProductos();
+</script>
+</body>
+</html>
